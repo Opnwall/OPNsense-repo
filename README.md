@@ -57,7 +57,7 @@ pkg update -f
 
 | 插件 | 版本 | 描述 |
 | --- | --- | --- |
-| `os-ddclient-opnwall` | 1.0.2 | 增强版 DDClient 替代方案，支持阿里云、腾讯云及 IPv6 接口 |
+| `os-ddclient-opnwall` | 1.0.2 | 增加阿里云、腾讯云及 IPv6 接口 |
 | `os-ddns-go` | 1.0.2 | DDNS-Go 动态 DNS |
 | `os-easytier` | 1.0.1 | EasyTier 组网 VPN |
 | `os-lang` | 1.0.4 | 中文汉化工具 |
